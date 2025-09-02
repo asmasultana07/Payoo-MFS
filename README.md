@@ -1,4 +1,4 @@
-# <img src="./assets/Group.png" width=40> Deshi Deals
+# <img src="payoo.png" width=40> Payoo
 
 > Build a Payoo Banking System App with Responsive web design
 >   - 📂 GitHub Repository : https://github.com/asmasultana07/Payoo-MFS
